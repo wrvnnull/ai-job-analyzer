@@ -1,0 +1,1 @@
+We are hiring a Junior QA Engineer. Required skills: Playwright, Python, SQL, API testing, CI/CD. You will write end-to-end tests, automate regression suites, and maintain GitHub Actions pipelines. Remote friendly.

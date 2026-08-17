@@ -1,0 +1,1 @@
+Irvan Fauzi — Junior Full-Stack Web Developer. Skills: PHP, MySQL, JavaScript, HTML, CSS, Git, Python, React basics, Postman. Projects: student assessment web app (PHP/MySQL), Python market-making bot, Playwright E2E portfolio tests, Postman API collection. BNSP Certified Programmer.
